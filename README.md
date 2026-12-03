@@ -1,0 +1,19 @@
+### Hi, I'm James
+
+I'm a Process Improvement Analyst in the North East of England. At work I spend a lot of time asking "why do we do it this way?", and at home I've started answering the same question with a bit of code (Python mostly, plus whatever language the problem needs). The rest of the time I'd rather be out trail running.
+
+### Why 0094994?
+
+When I joined Northern Rock in 1999, your payroll number was your login ID. Everything you did on the system had your number next to it, and people often recognised each other in the system notes by their numbers rather than their names.
+
+The system was updated over the years, first to add names and later to drop the payroll numbers altogether, but mine stuck with me. I've always thought of 0094994 as a personal signature, so it seemed right to carry on using it here.
+
+### What I've built
+
+- **[Aircraft Tracker](https://github.com/0094994/aircraft-tracker)** – a Windows tray app that tells you when an aircraft flies within a set distance of your home, using free community ADS-B data. Clicking the notification opens the aircraft on a live map. [Download the installer](https://github.com/0094994/aircraft-tracker/releases/latest) (it isn't code-signed, so Windows will probably warn you first).
+
+Everything here started as a problem of my own that I wanted to solve, then got tidied up so other people can use it too.
+
+### Get in touch
+
+Find me on [LinkedIn](https://www.linkedin.com/in/james-c-5231352a), or if something I've built isn't working, open an issue on that project.
