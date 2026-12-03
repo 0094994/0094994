@@ -11,6 +11,7 @@ The system was updated over the years, first to add names and later to drop the 
 ### What I've built
 
 - **[Aircraft Tracker](https://github.com/0094994/aircraft-tracker)** – a Windows tray app that tells you when an aircraft flies within a set distance of your home, using free community ADS-B data. Clicking the notification opens the aircraft on a live map. [Download the installer](https://github.com/0094994/aircraft-tracker/releases/latest) (it isn't code-signed, so Windows will probably warn you first).
+- **[Garmin Connect IQ apps](https://apps.garmin.com/developer/0ba8dca0-3a1c-471b-87a3-f1f7d91985fe/apps)** – apps for Garmin watches, mostly built around my own running (pacing, climbing, backyard ultras and daylight). Written in Monkey C and published through Garmin's Connect IQ store.
 
 Everything here started as a problem of my own that I wanted to solve, then got tidied up so other people can use it too.
 
