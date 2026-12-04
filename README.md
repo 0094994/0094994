@@ -10,10 +10,11 @@ The system was updated over the years, first to add names and later to drop the 
 
 ### What I've built
 
-- **[Aircraft Tracker](https://github.com/0094994/aircraft-tracker)** – a Windows tray app that tells you when an aircraft flies within a set distance of your home, using free community ADS-B data. Clicking the notification opens the aircraft on a live map. [Download the installer](https://github.com/0094994/aircraft-tracker/releases/latest) (it isn't code-signed, so Windows will probably warn you first).
+- **[Aircraft Tracker](https://github.com/0094994/aircraft-tracker)** – a tray app for Windows and Linux that tells you when an aircraft flies within a set distance of your home, using free community ADS-B data. Clicking the notification opens the aircraft on a live map. [Download it](https://github.com/0094994/aircraft-tracker/releases/latest) (the Windows installer isn't code-signed, so Windows will probably warn you first).
+- **[Outlaw Hunt](https://0094994.itch.io/outlaw-hunt)** – a Wild West murder-mystery game that plays in the browser. You're a bounty hunter tracking a killer and their gang across twelve frontier towns, piecing together unreliable rumours, wanted posters and witness sketches, while dodging Pinkerton agents, sore losers at the poker table and the desert sun. Every case is randomly generated. Play it free on itch.io.
 - **[Garmin Connect IQ apps](https://apps.garmin.com/developer/0ba8dca0-3a1c-471b-87a3-f1f7d91985fe/apps)** – apps for Garmin watches, mostly built around my own running (pacing, climbing, backyard ultras and daylight). Written in Monkey C and published through Garmin's Connect IQ store.
 
-Everything here started as a problem of my own that I wanted to solve, then got tidied up so other people can use it too.
+Most of what's here started as a problem of my own that I wanted to solve, then got tidied up so other people can use it too.
 
 ### Get in touch
 
